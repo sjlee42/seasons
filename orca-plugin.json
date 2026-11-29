@@ -2,8 +2,8 @@
   "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
   "manifestVersion": 2,
   "id": "seasons",
-  "name": "Seasons Light",
-  "version": "0.1.0",
+  "name": "Seasons",
+  "version": "0.1.1",
   "description": "Four light themes, one for each season, drawn from film-still palettes, with matching terminal palettes.",
   "author": {
     "name": "sjlee42",
@@ -13,7 +13,7 @@
   "repository": "https://github.com/sjlee42/seasons",
   "cover": {
     "path": "images/cover.jpg",
-    "alt": "Seasons Light cover: one Orca window sliced into Spring Meadow, Summer Evening, Autumn Field and Winter Snowfield, with each theme's accent colours"
+    "alt": "Seasons cover: one Orca window sliced into Spring Meadow, Summer Evening, Autumn Field and Winter Snowfield, with each theme's accent colours"
   },
   "screenshots": [
     {

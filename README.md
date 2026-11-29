@@ -1,8 +1,8 @@
-# Seasons Light
+# Seasons
 
-![Seasons Light: one Orca window in Spring, Summer, Autumn and Winter](images/cover.jpg)
+![Seasons: one Orca window in Spring, Summer, Autumn and Winter](images/cover.jpg)
 
-Four light Orca themes, one for each season. Each comes with a matching terminal palette.
+Four light Orca themes, one for each season. Each comes with a matching terminal palette. Dark versions are planned.
 
 | Theme | Background | Text | Accent |
 |---|---|---|---|
