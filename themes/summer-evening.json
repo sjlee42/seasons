@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "base": "light",
+  "tokens": {
+    "--background": "#f5f1ec",
+    "--editor-surface": "#faf8f5",
+    "--foreground": "#1f3315",
+    "--card": "#ffffff",
+    "--card-foreground": "#1f3315",
+    "--popover": "#ffffff",
+    "--popover-foreground": "#1f3315",
+    "--primary": "#2f64ad",
+    "--primary-foreground": "#ffffff",
+    "--secondary": "#e9e2da",
+    "--secondary-foreground": "#1f3315",
+    "--muted": "#eee8e1",
+    "--muted-foreground": "#55634a",
+    "--accent": "#d6e3f5",
+    "--accent-foreground": "#1a2f12",
+    "--border": "#d9cfc4",
+    "--input": "#d9cfc4",
+    "--ring": "#426fa8",
+    "--chart-1": "#4984d0",
+    "--chart-2": "#29401c",
+    "--chart-3": "#78a1d9",
+    "--chart-4": "#c98a55",
+    "--chart-5": "#a6c3e9",
+    "--sidebar": "#d7e2f0",
+    "--sidebar-foreground": "#1f3315",
+    "--sidebar-primary": "#2f64ad",
+    "--sidebar-primary-foreground": "#ffffff",
+    "--sidebar-accent": "#c8d8ee",
+    "--sidebar-accent-foreground": "#1a2f12",
+    "--sidebar-border": "#bfcde0",
+    "--sidebar-ring": "#426fa8",
+    "--worktree-sidebar": "#d7e2f0",
+    "--worktree-sidebar-foreground": "#1f3315",
+    "--worktree-sidebar-accent": "#c8d8ee",
+    "--worktree-sidebar-accent-foreground": "#1a2f12",
+    "--worktree-sidebar-border": "#bfcde0",
+    "--worktree-sidebar-ring": "#426fa8",
+    "--worktree-sidebar-active": "#b9cde9",
+    "--worktree-sidebar-active-border": "#2f64ad",
+    "--host-badge": "#dde8d3",
+    "--host-badge-foreground": "#29401c",
+    "--tab-bar": "#d7e2f0",
+    "--tab-active": "#faf8f5",
+    "--tab-active-foreground": "#1f3315",
+    "--tab-active-indicator": "#4984d0",
+    "--tab-inactive": "#d7e2f0",
+    "--tab-inactive-foreground": "#55634a",
+    "--split-divider": "#d9cfc4",
+    "--split-divider-hover": "#78a1d9",
+    "--chat-user-message": "#e3ebf6",
+    "--chat-bold-foreground": "#142210",
+    "--chat-muted-foreground": "#55634a",
+    "--chat-inline-code": "#e6ecdc",
+    "--chat-inline-code-foreground": "#29401c",
+    "--chat-code-block": "#f0ebe5",
+    "--chat-selection": "#c9daf1",
+    "--chat-selection-foreground": "#142210",
+    "--text-link": "#2f64ad",
+    "--theme-accent-foreground": "#29401c",
+    "--editor-selection": "#d3e1f4",
+    "--diff-added": "#2f5a1f",
+    "--diff-added-background": "#e3eed9",
+    "--diff-added-emphasis": "#c7dcb4",
+    "--diff-added-gutter": "#6f9a52",
+    "--diff-removed": "#9a3b2a",
+    "--diff-removed-background": "#f7e4df",
+    "--diff-removed-emphasis": "#eec3b8",
+    "--diff-removed-gutter": "#c97a63",
+    "--git-decoration-added": "#2f5a1f",
+    "--git-decoration-modified": "#2f64ad",
+    "--git-decoration-deleted": "#9a3b2a",
+    "--git-decoration-renamed": "#6a4a9a",
+    "--git-decoration-untracked": "#80531c",
+    "--git-decoration-copied": "#6a4a9a",
+    "--git-decoration-ignored": "#5f6955"
+  },
+  "tokenColors": [
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#69755c",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage",
+        "storage.type",
+        "storage.modifier",
+        "keyword.control"
+      ],
+      "settings": {
+        "foreground": "#256dd3"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "string.quoted",
+        "string.template",
+        "markup.inline.raw"
+      ],
+      "settings": {
+        "foreground": "#a65c12"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call"
+      ],
+      "settings": {
+        "foreground": "#2e8012"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#077c78"
+      }
+    },
+    {
+      "scope": [
+        "constant",
+        "constant.numeric",
+        "constant.language",
+        "variable.other.constant"
+      ],
+      "settings": {
+        "foreground": "#c93f1d"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "variable.parameter",
+        "meta.definition.variable"
+      ],
+      "settings": {
+        "foreground": "#1f3315"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag",
+        "markup.heading"
+      ],
+      "settings": {
+        "foreground": "#256dd3"
+      }
+    },
+    {
+      "scope": [
+        "entity.other.attribute-name",
+        "support.type.property-name"
+      ],
+      "settings": {
+        "foreground": "#a65c12"
+      }
+    },
+    {
+      "scope": [
+        "punctuation",
+        "meta.brace"
+      ],
+      "settings": {
+        "foreground": "#55634a"
+      }
+    }
+  ]
+}

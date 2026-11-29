@@ -1,0 +1,63 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stablyai/orca/main/docs/schemas/plugins/orca-plugin.v2.schema.json",
+  "manifestVersion": 2,
+  "id": "seasons",
+  "name": "Seasons Light",
+  "version": "0.1.0",
+  "description": "Four light themes, one for each season, drawn from film-still palettes, with matching terminal palettes.",
+  "author": {
+    "name": "sjlee42",
+    "url": "https://github.com/sjlee42"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/sjlee42/seasons",
+  "cover": {
+    "path": "images/cover.jpg",
+    "alt": "Seasons Light cover: one Orca window sliced into Spring Meadow, Summer Evening, Autumn Field and Winter Snowfield, with each theme's accent colours"
+  },
+  "screenshots": [
+    {
+      "path": "images/spring.jpg",
+      "alt": "Spring Meadow in Orca: TypeScript in the editor above a terminal with test and git output",
+      "caption": "Spring Meadow"
+    },
+    {
+      "path": "images/summer.jpg",
+      "alt": "Summer Evening in Orca: TypeScript in the editor above a terminal with test and git output",
+      "caption": "Summer Evening"
+    },
+    {
+      "path": "images/autumn.jpg",
+      "alt": "Autumn Field in Orca: TypeScript in the editor above a terminal with test and git output",
+      "caption": "Autumn Field"
+    },
+    {
+      "path": "images/winter.jpg",
+      "alt": "Winter Snowfield in Orca: TypeScript in the editor above a terminal with test and git output",
+      "caption": "Winter Snowfield"
+    },
+    {
+      "path": "images/terminal.png",
+      "alt": "The 16 terminal colours of each Seasons theme, normal and bright, beside a sample prompt",
+      "caption": "Terminal palettes"
+    }
+  ],
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      { "id": "spring-meadow", "title": "Seasons · Spring Meadow", "path": "themes/spring-meadow.json" },
+      { "id": "summer-evening", "title": "Seasons · Summer Evening", "path": "themes/summer-evening.json" },
+      { "id": "autumn-field", "title": "Seasons · Autumn Field", "path": "themes/autumn-field.json" },
+      { "id": "winter-snowfield", "title": "Seasons · Winter Snowfield", "path": "themes/winter-snowfield.json" }
+    ],
+    "terminalThemes": [
+      { "id": "spring-meadow", "title": "Seasons · Spring Meadow", "path": "terminal/spring-meadow.json" },
+      { "id": "summer-evening", "title": "Seasons · Summer Evening", "path": "terminal/summer-evening.json" },
+      { "id": "autumn-field", "title": "Seasons · Autumn Field", "path": "terminal/autumn-field.json" },
+      { "id": "winter-snowfield", "title": "Seasons · Winter Snowfield", "path": "terminal/winter-snowfield.json" }
+    ]
+  }
+}
