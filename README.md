@@ -4,7 +4,7 @@ Four light themes for [Orca](https://github.com/stablyai/orca), one for each sea
 
 ![Seasons cover: the name seasons and five color swatches per theme above one Orca window cut into four diagonal bands, one band per theme](images/cover.jpg)
 
-Each theme colors the whole app: sidebar, editor, chat, diffs and syntax. Its terminal palette has the same name. The palettes are drawn from film stills.
+Each theme colors the whole app: sidebar, editor, chat, diffs and syntax. Its terminal palette has the same name.
 
 Seasons has no dark themes yet. Dark versions of all four are planned for a later release.
 
@@ -68,6 +68,10 @@ orca plugin dev load .
 `validate` checks the manifest and theme files. `dev load` adds this folder to Orca, and Orca reloads the themes when a file changes. `orca plugin dev unload .` removes it.
 
 ## Changelog
+
+### 0.1.3
+
+- Shorter description in the plugin list.
 
 ### 0.1.2
 
