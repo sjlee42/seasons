@@ -67,27 +67,6 @@ orca plugin dev load .
 
 `validate` checks the manifest and theme files. `dev load` adds this folder to Orca, and Orca reloads the themes when a file changes. `orca plugin dev unload .` removes it.
 
-## Changelog
-
-### 0.1.3
-
-- Shorter description in the plugin list.
-
-### 0.1.2
-
-- New cover, screenshots and palette sheet at 2560×1600 (previously 1600×1000).
-- Labels on accent-colored fills are white, so they are readable in every theme.
-- The editor selection is translucent, so find matches show through it.
-
-### 0.1.1
-
-- Renamed from Seasons Light to Seasons.
-- Cover and labels set in Klee One.
-
-### 0.1.0
-
-- First release: four light themes with terminal palettes.
-
 ## Credits
 
 The lettering in the images is [Klee One](https://fonts.google.com/specimen/Klee+One), used under the SIL Open Font License.
