@@ -3,8 +3,8 @@
   "manifestVersion": 2,
   "id": "seasons",
   "name": "Seasons",
-  "version": "0.1.1",
-  "description": "Four light themes, one for each season, drawn from film-still palettes, with matching terminal palettes.",
+  "version": "0.1.2",
+  "description": "Four light themes, one for each season, with matching terminal palettes. The colors are drawn from film stills.",
   "author": {
     "name": "sjlee42",
     "url": "https://github.com/sjlee42"
@@ -13,32 +13,32 @@
   "repository": "https://github.com/sjlee42/seasons",
   "cover": {
     "path": "images/cover.jpg",
-    "alt": "Seasons cover: one Orca window sliced into Spring Meadow, Summer Evening, Autumn Field and Winter Snowfield, with each theme's accent colours"
+    "alt": "Seasons cover: the name seasons and five color swatches per theme above one Orca window cut into four diagonal bands, one band per theme"
   },
   "screenshots": [
     {
       "path": "images/spring.jpg",
-      "alt": "Spring Meadow in Orca: TypeScript in the editor above a terminal with test and git output",
+      "alt": "Spring Meadow in Orca, pale sky background with green highlights: a TypeScript file in the editor above a terminal with test results and git output",
       "caption": "Spring Meadow"
     },
     {
       "path": "images/summer.jpg",
-      "alt": "Summer Evening in Orca: TypeScript in the editor above a terminal with test and git output",
+      "alt": "Summer Evening in Orca, warm beige background with blue highlights: a TypeScript file in the editor above a terminal with test results and git output",
       "caption": "Summer Evening"
     },
     {
       "path": "images/autumn.jpg",
-      "alt": "Autumn Field in Orca: TypeScript in the editor above a terminal with test and git output",
+      "alt": "Autumn Field in Orca, parchment background with orange highlights: a TypeScript file in the editor above a terminal with test results and git output",
       "caption": "Autumn Field"
     },
     {
       "path": "images/winter.jpg",
-      "alt": "Winter Snowfield in Orca: TypeScript in the editor above a terminal with test and git output",
+      "alt": "Winter Snowfield in Orca, snow white background with dark red highlights: a TypeScript file in the editor above a terminal with test results and git output",
       "caption": "Winter Snowfield"
     },
     {
-      "path": "images/terminal.png",
-      "alt": "The 16 terminal colours of each Seasons theme, normal and bright, beside a sample prompt",
+      "path": "images/palette.jpg",
+      "alt": "The 16 terminal colors of each Seasons theme, normal above bright, on that theme's background with a sample prompt line",
       "caption": "Terminal palettes"
     }
   ],
